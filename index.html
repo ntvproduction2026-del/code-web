@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NTV Production — Quay Phim, Chụp Ảnh Sự Kiện, Livestream & Phim Doanh Nghiệp</title>
+  <meta name="description" content="Công ty TNHH Truyền Thông NTV Production — 89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh. Chuyên quay phim sự kiện, chụp ảnh sự kiện, livestream đa góc máy và quay phim doanh nghiệp tại TP. Hồ Chí Minh và toàn quốc." />
+  <link rel="icon" type="image/png" href="assets/logo-ntv-mark.png" />
+
+  <!-- Google Fonts: Archivo (Variable Width/Weight like nson.vn) + Be Vietnam Pro (Vietnamese UI perfection) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62.5..125,400..900&family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       FIXED EDITORIAL HEADER (Inspired by nson.vn minimalism)
+  ========================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#trang-chu" class="brand" aria-label="NTV Production Trang chủ">
+        <img src="assets/logo-ntv-mark.png" alt="Logo NTV Production" class="brand-mark" />
+        <div class="brand-text">
+          <span class="brand-name">NTV PRODUCTION</span>
+          <span class="brand-tagline">QUAY PHIM <span class="diamond">◆</span> SỰ KIỆN <span class="diamond">◆</span> LIVESTREAM</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#dich-vu" class="nav-link">Dịch vụ</a>
+        <a href="#du-an" class="nav-link">Dự án</a>
+        <a href="#album-drone" class="nav-link">Album Drone</a>
+        <a href="#gioi-thieu" class="nav-link">Giới thiệu</a>
+        <a href="#lien-he" class="nav-link">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#lien-he" class="btn-header-cta">Nhận báo giá</a>
+        <button type="button" class="menu-trigger" id="menuOpenBtn" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="navDrawer">
+          <span class="menu-label">MENU</span>
+          <span class="dot-grid" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <i></i><i></i><i></i>
+            <i></i><i></i><i></i>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       SLIDE-OVER NAVIGATION DRAWER (nson.vn signature)
+  ========================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="nav-drawer" id="navDrawer" aria-hidden="true" aria-label="Menu toàn trang">
+    <div class="drawer-head">
+      <div class="drawer-brand">
+        <img src="assets/logo-ntv-mark.png" alt="" class="drawer-logo" />
+        <span>NTV PRODUCTION</span>
+      </div>
+      <button type="button" class="drawer-close" id="menuCloseBtn" aria-label="Đóng menu">
+        <span>ĐÓNG</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-links">
+      <a href="#trang-chu" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">01</span>
+        <span class="drawer-title">TRANG CHỦ</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+      <a href="#dich-vu" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">02</span>
+        <span class="drawer-title">DỊCH VỤ</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+      <a href="#du-an" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">03</span>
+        <span class="drawer-title">DỰ ÁN TIÊU BIỂU</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+      <a href="#album-drone" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">04</span>
+        <span class="drawer-title">CHỤP ẢNH BẰNG DRONE</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+      <a href="#gioi-thieu" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">05</span>
+        <span class="drawer-title">GIỚI THIỆU</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+      <a href="#lien-he" class="drawer-link" data-close-drawer>
+        <span class="drawer-num">06</span>
+        <span class="drawer-title">LIÊN HỆ &amp; BÁO GIÁ</span>
+        <span class="drawer-arrow">→</span>
+      </a>
+    </nav>
+
+    <div class="drawer-footer">
+      <div class="drawer-contact-mini">
+        <p class="drawer-company">Công ty TNHH Truyền Thông NTV Production</p>
+        <p class="drawer-address">89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh</p>
+        <a href="tel:0982673937" class="drawer-hotline">0982 673 937</a>
+        <a href="mailto:ntvproduction2026@gmail.com" class="drawer-email">ntvproduction2026@gmail.com</a>
+      </div>
+      <div class="drawer-socials">
+        <a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+        <a href="https://zalo.me/0982673937" target="_blank" rel="noopener noreferrer">Zalo ↗</a>
+        <a href="tel:0982673937">Hotline ↗</a>
+        <a href="mailto:ntvproduction2026@gmail.com">Email ↗</a>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION (100vh 4x3 Real Production Mosaic + Showreel)
+    ========================================================== -->
+    <section class="hero" id="trang-chu">
+      <!-- 4x3 Visual Production Mosaic Grid using real YouTube project frames + studio visuals -->
+      <div class="hero-mosaic" aria-hidden="true">
+        <div class="mosaic-tile" data-project-trigger="snp-concert-2026">
+          <img src="https://i.ytimg.com/vi/ca-lB-30dRo/hqdefault.jpg" data-yt-thumb="ca-lB-30dRo" alt="" loading="eager" />
+          <span class="tile-badge">SN</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="ritavo-kohler-20">
+          <img src="https://i.ytimg.com/vi/qlQxWyop8gI/hqdefault.jpg" data-yt-thumb="qlQxWyop8gI" alt="" loading="eager" />
+          <span class="tile-badge">RK</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="elyse-island">
+          <img src="https://i.ytimg.com/vi/t1Paxoe9l-8/hqdefault.jpg" data-yt-thumb="t1Paxoe9l-8" alt="" loading="eager" />
+          <span class="tile-badge">EI</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="khang-dien-gladia">
+          <img src="https://i.ytimg.com/vi/x07gE0eNWNc/hqdefault.jpg" data-yt-thumb="x07gE0eNWNc" alt="" loading="eager" />
+          <span class="tile-badge">KD</span>
+        </div>
+
+        <div class="mosaic-tile" data-project-trigger="vinclub-cuchi">
+          <img src="https://i.ytimg.com/vi/Nn_Bq3ghDLA/hqdefault.jpg" data-yt-thumb="Nn_Bq3ghDLA" alt="" loading="eager" />
+          <span class="tile-badge">VC</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="palm-river-kickoff">
+          <img src="https://i.ytimg.com/vi/drS-HY1ubj8/hqdefault.jpg" data-yt-thumb="drS-HY1ubj8" alt="" loading="eager" />
+          <span class="tile-badge">PR</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="nam-mekong-plaza">
+          <img src="https://i.ytimg.com/vi/2jUb8Whqlu0/hqdefault.jpg" data-yt-thumb="2jUb8Whqlu0" alt="" loading="eager" />
+          <span class="tile-badge">NM</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="imperia-sensa-park">
+          <img src="https://i.ytimg.com/vi/xH8fEGXxGRY/hqdefault.jpg" data-yt-thumb="xH8fEGXxGRY" alt="" loading="eager" />
+          <span class="tile-badge">IS</span>
+        </div>
+
+        <div class="mosaic-tile" data-project-trigger="livestream-broadcast">
+          <img src="assets/images/service-livestream.jpg?v=2" alt="" loading="eager" />
+          <span class="tile-badge">LS</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="summit-photo">
+          <img src="assets/images/service-event-photo.jpg?v=2" alt="" loading="eager" />
+          <span class="tile-badge">EP</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="snp-concert-2026">
+          <img src="assets/images/service-corporate-film.jpg?v=2" alt="" loading="eager" />
+          <span class="tile-badge">CF</span>
+        </div>
+        <div class="mosaic-tile" data-project-trigger="snp-concert-2026">
+          <img src="assets/images/service-event-video.jpg?v=2" alt="" loading="eager" />
+          <span class="tile-badge">EV</span>
+        </div>
+      </div>
+
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-content container">
+        <div class="hero-badge rv">
+          <span class="pulse-dot"></span>
+          <span>CÔNG TY TNHH TRUYỀN THÔNG NTV PRODUCTION</span>
+        </div>
+
+        <h1 class="hero-title rv" data-delay="80">
+          KIẾN TẠO KHUNG HÌNH<br />
+          <span class="text-accent">NÂNG TẦM THƯƠNG HIỆU</span>
+        </h1>
+
+        <p class="hero-subtitle rv" data-delay="160">
+          Đơn vị sản xuất hình ảnh chuyên nghiệp tại <strong>TP. Hồ Chí Minh và toàn quốc</strong>:
+          <strong>Quay phim sự kiện</strong>, <strong>Chụp ảnh sự kiện</strong>,
+          <strong>Livestream đa góc máy</strong> và <strong>Quay phim doanh nghiệp</strong>.
+        </p>
+
+        <div class="hero-actions rv" data-delay="240">
+          <button type="button" class="btn btn-primary" id="openShowreelBtn">
+            <span class="btn-play-icon" aria-hidden="true">▶</span>
+            <span>XEM CLIP DEMO SHOWREEL</span>
+          </button>
+          <a href="#du-an" class="btn btn-ghost">
+            <span>XEM TẤT CẢ DỰ ÁN</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar container">
+        <div class="hero-disciplines">
+          <span>01. QUAY PHIM SỰ KIỆN</span>
+          <span class="sep">◆</span>
+          <span>02. CHỤP ẢNH SỰ KIỆN</span>
+          <span class="sep">◆</span>
+          <span>03. LIVESTREAM</span>
+          <span class="sep">◆</span>
+          <span>04. PHIM DOANH NGHIỆP</span>
+          <span class="sep">◆</span>
+          <span>05. CHỤP ẢNH BẰNG DRONE</span>
+        </div>
+        <a href="#dich-vu" class="scroll-cue" aria-label="Cuộn xuống xem dịch vụ">
+          <span>CUỘN XUỐNG</span>
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         KINETIC SERVICE MARQUEE TOP (nson.vn iconic orange strip)
+    ========================================================== -->
+    <div class="marquee marquee-accent" aria-label="Danh sách dịch vụ nổi bật">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>QUAY PHIM SỰ KIỆN</span><span class="m-sep">◆</span>
+          <span>CHỤP ẢNH SỰ KIỆN</span><span class="m-sep">◆</span>
+          <span>LIVESTREAM ĐA GÓC MÁY</span><span class="m-sep">◆</span>
+          <span>QUAY PHIM DOANH NGHIỆP</span><span class="m-sep">◆</span>
+          <span>CHỤP ẢNH BẰNG DRONE</span><span class="m-sep">◆</span>
+          <span>GALA DINNER &amp; CONCERT</span><span class="m-sep">◆</span>
+          <span>LỄ KICKOFF &amp; RA MẮT DỰ ÁN</span><span class="m-sep">◆</span>
+          <span>PHIM TỰ GIỚI THIỆU</span><span class="m-sep">◆</span>
+          <span>TVC QUẢNG CÁO</span><span class="m-sep">◆</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>QUAY PHIM SỰ KIỆN</span><span class="m-sep">◆</span>
+          <span>CHỤP ẢNH SỰ KIỆN</span><span class="m-sep">◆</span>
+          <span>LIVESTREAM ĐA GÓC MÁY</span><span class="m-sep">◆</span>
+          <span>QUAY PHIM DOANH NGHIỆP</span><span class="m-sep">◆</span>
+          <span>CHỤP ẢNH BẰNG DRONE</span><span class="m-sep">◆</span>
+          <span>GALA DINNER &amp; CONCERT</span><span class="m-sep">◆</span>
+          <span>LỄ KICKOFF &amp; RA MẮT DỰ ÁN</span><span class="m-sep">◆</span>
+          <span>PHIM TỰ GIỚI THIỆU</span><span class="m-sep">◆</span>
+          <span>TVC QUẢNG CÁO</span><span class="m-sep">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         SERVICES SECTION (4 Core Pillars: Watermark + Dark Craft)
+    ========================================================== -->
+    <section class="section services-section" id="dich-vu">
+      <div class="container">
+        <div class="section-head rv">
+          <div class="section-head-left">
+            <span class="eyebrow">01 / LĨNH VỰC HOẠT ĐỘNG</span>
+            <h2 class="section-title">GIẢI PHÁP HÌNH ẢNH<br />CHUYÊN SÂU CHO DOANH NGHIỆP</h2>
+          </div>
+          <p class="section-lead">
+            Mỗi khung hình đều được tính toán kỹ lưỡng về ánh sáng, góc máy và nhịp điệu dựng phim để tối đa hóa giá trị truyền thông sau sự kiện.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01 -->
+          <article class="service-card rv">
+            <span class="watermark-num" aria-hidden="true">01</span>
+            <div class="service-media">
+              <img src="assets/images/service-event-video.jpg?v=2" alt="Dịch vụ quay phim sự kiện chuyên nghiệp NTV Production" loading="lazy" />
+              <span class="service-tag">4K CINEMA · HIGHLIGHT &amp; RECAP</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta">DỊCH VỤ 01</div>
+              <h3 class="service-title">QUAY PHIM SỰ KIỆN</h3>
+              <p class="service-desc">
+                Ghi lại trọn vẹn cảm xúc, quy mô và dấu ấn thương hiệu tại lễ Kickoff dự án, đại nhạc hội Concert, Gala Dinner, lễ kỷ niệm thành lập và hội nghị khách hàng.
+              </p>
+              <ul class="service-list">
+                <li>Quay Highlight / Recap 3–5 phút giàu cảm xúc &amp; bản Full toàn chương trình</li>
+                <li>Hệ thống máy quay 4K Cinema, Gimbal chống rung, Boom/Crane &amp; Flycam</li>
+                <li>Hỗ trợ dựng nhanh Same-Day Edit phát ngay trong chương trình</li>
+              </ul>
+              <div class="service-foot">
+                <a href="#lien-he" class="service-cta" data-select-service="Quay phim sự kiện">
+                  <span>Nhận báo giá gói này</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 02 -->
+          <article class="service-card rv" data-delay="90">
+            <span class="watermark-num" aria-hidden="true">02</span>
+            <div class="service-media">
+              <img src="assets/images/service-event-photo.jpg?v=2" alt="Dịch vụ chụp ảnh sự kiện chuyên nghiệp NTV Production" loading="lazy" />
+              <span class="service-tag">TRẢ ẢNH NHANH PR · FULL-FRAME</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta">DỊCH VỤ 02</div>
+              <h3 class="service-title">CHỤP ẢNH SỰ KIỆN</h3>
+              <p class="service-desc">
+                Bắt trọn từng khoảnh khắc đắt giá từ ánh nhìn khách mời VIP, sân khấu bùng nổ đến không gian check-in sang trọng với màu sắc trong trẻo, sắc nét.
+              </p>
+              <ul class="service-list">
+                <li>Chụp phóng sự sự kiện, chân dung lãnh đạo &amp; ảnh tập thể chuyên nghiệp</li>
+                <li>Gửi ngay 20–30 ảnh chọn lọc đã chỉnh màu trong khi sự kiện đang diễn ra</li>
+                <li>Bàn giao toàn bộ thư viện ảnh hậu kỳ chất lượng cao trong vòng 24 giờ</li>
+              </ul>
+              <div class="service-foot">
+                <a href="#lien-he" class="service-cta" data-select-service="Chụp ảnh sự kiện">
+                  <span>Nhận báo giá gói này</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 03 -->
+          <article class="service-card rv">
+            <span class="watermark-num" aria-hidden="true">03</span>
+            <div class="service-media">
+              <img src="assets/images/service-livestream.jpg?v=2" alt="Dịch vụ livestream đa góc máy chuyên nghiệp NTV Production" loading="lazy" />
+              <span class="service-tag">MULTI-CAM · BROADCAST FULL HD / 4K</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta">DỊCH VỤ 03</div>
+              <h3 class="service-title">LIVESTREAM CHUYÊN NGHIỆP</h3>
+              <p class="service-desc">
+                Phát sóng trực tiếp chuẩn truyền hình cho hội thảo, ra mắt dự án, talkshow, đại hội cổ đông và sự kiện đa nền tảng Facebook, YouTube, TikTok, Zoom.
+              </p>
+              <ul class="service-list">
+                <li>Đa góc máy 2–6 camera chuyển cảnh mượt mà qua bàn trộn ATEM / vMix</li>
+                <li>Thiết kế đồ họa trực tiếp: khung thương hiệu, Lower Third, slide &amp; TVC xen kẽ</li>
+                <li>Âm thanh lọc nhiễu từ bàn mixer &amp; đường truyền mạng dự phòng ổn định 99.9%</li>
+              </ul>
+              <div class="service-foot">
+                <a href="#lien-he" class="service-cta" data-select-service="Livestream chuyên nghiệp">
+                  <span>Nhận báo giá gói này</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 04 -->
+          <article class="service-card rv" data-delay="90">
+            <span class="watermark-num" aria-hidden="true">04</span>
+            <div class="service-media">
+              <img src="assets/images/service-corporate-film.jpg?v=2" alt="Dịch vụ quay phim doanh nghiệp chuyên nghiệp NTV Production" loading="lazy" />
+              <span class="service-tag">CORPORATE FILM · TVC &amp; PROFILE</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta">DỊCH VỤ 04</div>
+              <h3 class="service-title">QUAY PHIM DOANH NGHIỆP</h3>
+              <p class="service-desc">
+                Xây dựng hồ sơ năng lực bằng hình ảnh đầy thuyết phục: phim tự giới thiệu công ty, phim kỷ niệm thành lập, phim nhà máy, phỏng vấn lãnh đạo và TVC thương hiệu.
+              </p>
+              <ul class="service-list">
+                <li>Trọn gói sáng tạo ý tưởng, biên tập kịch bản, phân cảnh &amp; đạo diễn hiện trường</li>
+                <li>Hệ thống ánh sáng Cinema, Flycam toàn cảnh, thu âm hiện trường &amp; Voice-off song ngữ</li>
+                <li>Motion Graphic 2D/3D hiện đại, chỉnh màu DaVinci Resolve chuẩn thương hiệu</li>
+              </ul>
+              <div class="service-foot">
+                <a href="#lien-he" class="service-cta" data-select-service="Quay phim doanh nghiệp">
+                  <span>Nhận báo giá gói này</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Service 05 (Featured Full-Width Card: Chụp ảnh bằng drone) -->
+          <article class="service-card service-card-wide rv">
+            <span class="watermark-num" aria-hidden="true">05</span>
+            <div class="service-media">
+              <img src="assets/images/drone/drone-01.jpg" alt="Dịch vụ chụp ảnh bằng drone chuyên nghiệp NTV Production" loading="lazy" />
+              <span class="service-tag">AERIAL DRONE · FLYCAM ĐỘ PHÂN GIẢI CAO</span>
+            </div>
+            <div class="service-body">
+              <div class="service-meta">DỊCH VỤ 05 · HẠNG MỤC CHUYÊN BIỆT</div>
+              <h3 class="service-title">CHỤP ẢNH BẰNG DRONE</h3>
+              <p class="service-desc">
+                Góc nhìn trên không đầy choáng ngợp cho đại nhạc hội pháo hoa, sự kiện ngoài trời quy mô lớn, khu đô thị – bất động sản, kiến trúc mặt đứng và tiến độ công trình xây dựng trên toàn quốc.
+              </p>
+              <ul class="service-list">
+                <li>Chụp toàn cảnh sân khấu, pháo hoa, top-down 90° &amp; chụp hoàng hôn / blue hour nghệ thuật</li>
+                <li>Chụp kiến trúc dự án bất động sản, nhà máy, khu công nghiệp và hồ sơ tiến độ công trình</li>
+                <li>Thiết bị Flycam chuyên dụng độ phân giải cao, kiểm soát ánh sáng đêm sắc nét &amp; tuân thủ an toàn bay</li>
+              </ul>
+              <div class="service-foot service-foot-dual">
+                <a href="#album-drone" class="service-cta service-cta-accent">
+                  <span>Xem Album 10 ảnh Drone</span>
+                  <span class="arrow">↓</span>
+                </a>
+                <a href="#lien-he" class="service-cta" data-select-service="Chụp ảnh bằng drone">
+                  <span>Nhận báo giá gói này</span>
+                  <span class="arrow">→</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         FEATURED PORTFOLIO (Real YouTube Projects from @NTVPRODUCTION-i5d)
+    ========================================================== -->
+    <section class="section portfolio-section" id="du-an">
+      <div class="container">
+        <div class="section-head rv">
+          <div class="section-head-left">
+            <span class="eyebrow">02 / DỰ ÁN TIÊU BIỂU · YOUTUBE SHOWCASE</span>
+            <h2 class="section-title">SẢN PHẨM THỰC TẾ ĐÃ THỰC HIỆN</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Lọc dự án theo lĩnh vực">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Tất cả</button>
+            <button type="button" class="filter-btn" data-filter="event-video" role="tab" aria-selected="false">Quay phim sự kiện</button>
+            <button type="button" class="filter-btn" data-filter="corporate" role="tab" aria-selected="false">Phim doanh nghiệp</button>
+            <button type="button" class="filter-btn" data-filter="livestream" role="tab" aria-selected="false">Livestream</button>
+            <button type="button" class="filter-btn" data-filter="event-photo" role="tab" aria-selected="false">Chụp ảnh sự kiện</button>
+            <button type="button" class="filter-btn" data-filter="drone" role="tab" aria-selected="false">Chụp ảnh bằng drone</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Real YouTube Project 1: SNP Concert 2026 -->
+          <article class="project-card rv" data-category="event-video" data-project="snp-concert-2026" tabindex="0" role="button" aria-label="Xem video dự án SNP Concert 2026 - Tổng Công Ty Tân Cảng Sài Gòn">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/ca-lB-30dRo/hqdefault.jpg" data-yt-thumb="ca-lB-30dRo" alt="SNP Concert 2026 - Tổng Công Ty Tân Cảng Sài Gòn" loading="lazy" />
+              <span class="project-monogram">SN</span>
+              <span class="project-duration">08:01</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">TỔNG CÔNG TY TÂN CẢNG SÀI GÒN | SNP CONCERT 2026</h3>
+                <p class="project-meta">Quay phim sự kiện · Đại nhạc hội &amp; Recap · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 2: RitaVõ x KOHLER -->
+          <article class="project-card rv" data-delay="90" data-category="corporate" data-project="ritavo-kohler-20" tabindex="0" role="button" aria-label="Xem video dự án RitaVõ x KOHLER 20 Năm Chung Tầm Nhìn">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/qlQxWyop8gI/hqdefault.jpg" data-yt-thumb="qlQxWyop8gI" alt="RitaVõ x KOHLER 20 Năm Chung Tầm Nhìn - Vươn Tầm Vóc" loading="lazy" />
+              <span class="project-monogram">RK</span>
+              <span class="project-duration">04:10</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">RITAVÕ × KOHLER | 20 NĂM CHUNG TẦM NHÌN – VƯƠN TẦM VÓC</h3>
+                <p class="project-meta">Phim doanh nghiệp &amp; Kỷ niệm · Recap · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 3: Elyse Island -->
+          <article class="project-card rv" data-category="event-video" data-project="elyse-island" tabindex="0" role="button" aria-label="Xem video dự án Elyse Island Echoes of Ethereal in Saigon">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/t1Paxoe9l-8/hqdefault.jpg" data-yt-thumb="t1Paxoe9l-8" alt="Elyse Island Echoes of Ethereal in Saigon" loading="lazy" />
+              <span class="project-monogram">EI</span>
+              <span class="project-duration">03:27</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">ELYSE ISLAND | ECHOES OF ETHEREAL IN SAIGON</h3>
+                <p class="project-meta">Quay phim sự kiện · Event Recap · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 4: Khang Điền - Gladia Height -->
+          <article class="project-card rv" data-delay="90" data-category="event-video" data-project="khang-dien-gladia" tabindex="0" role="button" aria-label="Xem video dự án Kickoff Gladia Height - Khang Điền">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/x07gE0eNWNc/hqdefault.jpg" data-yt-thumb="x07gE0eNWNc" alt="Kickoff Gladia Height - Khang Điền" loading="lazy" />
+              <span class="project-monogram">KD</span>
+              <span class="project-duration">03:13</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">KHANG ĐIỀN | KICKOFF GLADIA HEIGHT</h3>
+                <p class="project-meta">Quay phim sự kiện · Lễ ra quân dự án · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 5: VinClub CuChi - BIBPIX -->
+          <article class="project-card rv" data-category="corporate" data-project="vinclub-cuchi" tabindex="0" role="button" aria-label="Xem video dự án VinClub Củ Chi - BIBPIX">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/Nn_Bq3ghDLA/hqdefault.jpg" data-yt-thumb="Nn_Bq3ghDLA" alt="VinClub Củ Chi - BIBPIX Event Recap" loading="lazy" />
+              <span class="project-monogram">VC</span>
+              <span class="project-duration">03:26</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">VINCLUB CỦ CHI – BIBPIX | EVENT RECAP</h3>
+                <p class="project-meta">Phim doanh nghiệp &amp; Cộng đồng · Recap · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 6: Palm River - Hương Việt Properties -->
+          <article class="project-card rv" data-delay="90" data-category="event-video" data-project="palm-river-kickoff" tabindex="0" role="button" aria-label="Xem video dự án Kickoff Palm River - Hương Việt Properties">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/drS-HY1ubj8/hqdefault.jpg" data-yt-thumb="drS-HY1ubj8" alt="Kickoff Palm River - Hương Việt Properties" loading="lazy" />
+              <span class="project-monogram">PR</span>
+              <span class="project-duration">03:40</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">HƯƠNG VIỆT PROPERTIES | KICKOFF PALM RIVER</h3>
+                <p class="project-meta">Quay phim sự kiện · Lễ Kickoff dự án · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 7: Nam Mekong Grand Plaza Bình Dương -->
+          <article class="project-card rv" data-category="event-video" data-project="nam-mekong-plaza" tabindex="0" role="button" aria-label="Xem video dự án Kickoff Nam Mekong Grand Plaza Bình Dương">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/2jUb8Whqlu0/hqdefault.jpg" data-yt-thumb="2jUb8Whqlu0" alt="Kickoff Nam Mekong Grand Plaza Bình Dương" loading="lazy" />
+              <span class="project-monogram">NM</span>
+              <span class="project-duration">04:04</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">NAM MEKONG | KICKOFF GRAND PLAZA BÌNH DƯƠNG</h3>
+                <p class="project-meta">Quay phim sự kiện · Event Recap · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Real YouTube Project 8: The Imperia Sensa Park -->
+          <article class="project-card rv" data-delay="90" data-category="event-video" data-project="imperia-sensa-park" tabindex="0" role="button" aria-label="Xem video dự án Lễ Phát Động Dự Án The Imperia Sensa Park">
+            <div class="project-thumb">
+              <img src="https://i.ytimg.com/vi/xH8fEGXxGRY/hqdefault.jpg" data-yt-thumb="xH8fEGXxGRY" alt="Lễ Phát Động Dự Án The Imperia Sensa Park" loading="lazy" />
+              <span class="project-monogram">IS</span>
+              <span class="project-duration">03:12</span>
+              <span class="project-media-badge is-video" aria-label="Phát video YouTube">▶</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">THE IMPERIA SENSA PARK | LỄ PHÁT ĐỘNG DỰ ÁN</h3>
+                <p class="project-meta">Quay phim sự kiện · Lễ ra quân · YouTube</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Showcase Project 9: Livestream Multi-Cam -->
+          <article class="project-card rv" data-category="livestream" data-project="livestream-broadcast" tabindex="0" role="button" aria-label="Xem chi tiết dịch vụ Livestream Đa Góc Máy Chuyên Nghiệp">
+            <div class="project-thumb">
+              <img src="assets/images/service-livestream.jpg?v=2" alt="Livestream Đa Góc Máy Hội Nghị & Ra Mắt Dự Án" loading="lazy" />
+              <span class="project-monogram">LS</span>
+              <span class="project-media-badge is-live" aria-label="Dự án livestream">● LIVE</span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">NTV BROADCAST | LIVESTREAM ĐA NỀN TẢNG 4 GÓC MÁY</h3>
+                <p class="project-meta">Livestream chuyên nghiệp · ATEM / vMix · Toàn quốc</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Showcase Project 10: Event Photography -->
+          <article class="project-card rv" data-delay="90" data-category="event-photo" data-project="summit-photo" tabindex="0" role="button" aria-label="Xem chi tiết dịch vụ Chụp Ảnh Phóng Sự Sự Kiện & Trả Ảnh PR Nhanh">
+            <div class="project-thumb">
+              <img src="assets/images/service-event-photo.jpg?v=2" alt="Chụp Ảnh Phóng Sự Sự Kiện & Khách Mời VIP" loading="lazy" />
+              <span class="project-monogram">EP</span>
+              <span class="project-media-badge is-photo" aria-label="Dự án chụp ảnh">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                </svg>
+              </span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">NTV PHOTOGRAPHY | CHỤP ẢNH SỰ KIỆN &amp; TRẢ ẢNH PR NHANH</h3>
+                <p class="project-meta">Chụp ảnh sự kiện · Phóng sự &amp; VIP · Trả ảnh 24h</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+
+          <!-- Showcase Project 11: Drone Photography Album Card -->
+          <article class="project-card rv" data-category="drone" data-open-drone-album="0" tabindex="0" role="button" aria-label="Mở Album 10 ảnh Chụp ảnh bằng drone">
+            <div class="project-thumb">
+              <img src="assets/images/drone/drone-03.jpg" alt="Album Chụp ảnh bằng drone NTV Production" loading="lazy" />
+              <span class="project-monogram">DR</span>
+              <span class="project-duration">ALBUM · 10 ẢNH</span>
+              <span class="project-media-badge is-photo" aria-label="Mở Album Drone">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </span>
+            </div>
+            <div class="project-info">
+              <div>
+                <h3 class="project-name">NTV AERIAL | ALBUM CHỤP ẢNH BẰNG DRONE (10 TÁC PHẨM)</h3>
+                <p class="project-meta">Chụp ảnh bằng drone · Đại nhạc hội · Bất động sản · Kiến trúc</p>
+              </div>
+              <span class="project-arrow" aria-hidden="true">→</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="portfolio-more rv">
+          <a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent">
+            <span>XEM TOÀN BỘ VIDEO TRÊN KÊNH YOUTUBE NTV PRODUCTION</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         DEDICATED DRONE PHOTOGRAPHY ALBUM (10 Aerial Photos + Lightbox)
+    ========================================================== -->
+    <section class="section drone-album-section" id="album-drone">
+      <div class="container">
+        <div class="section-head rv">
+          <div class="section-head-left">
+            <span class="eyebrow">ALBUM HẠNG MỤC DỊCH VỤ · 10 TÁC PHẨM THỰC TẾ</span>
+            <h2 class="section-title">CHỤP ẢNH BẰNG <span class="text-accent">DRONE</span></h2>
+          </div>
+          <div class="drone-head-right">
+            <p class="section-lead">
+              Tuyển tập góc chụp trên không ấn tượng từ đại nhạc hội pháo hoa, lễ hội quy mô lớn đến kiến trúc mặt đứng, khu đô thị và tiến độ công trình. Nhấn vào từng ảnh để xem toàn màn hình.
+            </p>
+            <div class="drone-head-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-open-drone-album="0">
+                <span>XEM TRÌNH CHIẾU ALBUM (10 ẢNH)</span>
+                <span>⤢</span>
+              </button>
+              <a href="#lien-he" class="btn btn-ghost btn-sm" data-select-service="Chụp ảnh bằng drone">
+                <span>Báo giá chụp Drone →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Featured Row: 2 Signature Wide Aerial Masterpieces -->
+        <div class="drone-grid-featured">
+          <figure class="drone-card rv" data-open-drone-album="0" tabindex="0" role="button" aria-label="Xem ảnh 01: Tổ Quốc Trong Tim - Đại nhạc hội & Pháo hoa">
+            <img src="assets/images/drone/drone-01.jpg" alt="Chụp ảnh bằng drone - Tổ Quốc Trong Tim Đại nhạc hội & Pháo hoa" loading="lazy" />
+            <span class="drone-index">01 / 10</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>TỔ QUỐC TRONG TIM — ĐẠI NHẠC HỘI &amp; PHÁO HOA</strong>
+              <span>Góc rộng trên không · Sự kiện quy mô hàng chục nghìn khán giả</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="90" data-open-drone-album="1" tabindex="0" role="button" aria-label="Xem ảnh 02: Góc nhìn Top-Down 90 độ Sân khấu Đại nhạc hội">
+            <img src="assets/images/drone/drone-03.jpg" alt="Chụp ảnh bằng drone - Góc nhìn thẳng đứng Top-down sân khấu đại nhạc hội" loading="lazy" />
+            <span class="drone-index">02 / 10</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>SÂN KHẤU ĐẠI NHẠC HỘI — GÓC NHÌN TOP-DOWN 90°</strong>
+              <span>Bố cục đối xứng hoàn hảo · Biển ánh sáng khán giả</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Gallery Grid: 8 Remaining Aerial Masterpieces (4x2 Desktop, 2x4 Mobile) -->
+        <div class="drone-grid-sub">
+          <figure class="drone-card rv" data-open-drone-album="2" tabindex="0" role="button" aria-label="Xem ảnh 03: Đại nhạc hội The Global City & Pháo hoa">
+            <img src="assets/images/drone/drone-02.jpg" alt="Chụp ảnh bằng drone - Đại nhạc hội & Pháo hoa The Global City" loading="lazy" />
+            <span class="drone-index">03</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>ĐẠI NHẠC HỘI &amp; PHÁO HOA</strong>
+              <span>Toàn cảnh sân khấu ban đêm</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="60" data-open-drone-album="3" tabindex="0" role="button" aria-label="Xem ảnh 04: Đại nhạc hội bãi biển & Pháo hoa">
+            <img src="assets/images/drone/drone-04.jpg" alt="Chụp ảnh bằng drone - Đại nhạc hội bãi biển Sprite và pháo hoa" loading="lazy" />
+            <span class="drone-index">04</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>LỄ HỘI ÂM NHẠC BÃI BIỂN</strong>
+              <span>Pháo hoa phản chiếu mặt biển</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="120" data-open-drone-album="4" tabindex="0" role="button" aria-label="Xem ảnh 05: Sự kiện Đại học FPT lúc hoàng hôn">
+            <img src="assets/images/drone/drone-05.jpg" alt="Chụp ảnh bằng drone - Sự kiện âm nhạc Trường Đại học FPT lúc hoàng hôn" loading="lazy" />
+            <span class="drone-index">05</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>ĐẠI HỌC FPT — HOÀNG HÔN</strong>
+              <span>Toàn cảnh sân khấu &amp; khuôn viên</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="180" data-open-drone-album="5" tabindex="0" role="button" aria-label="Xem ảnh 06: The Global City SOHO Art Ave">
+            <img src="assets/images/drone/drone-06.jpg" alt="Chụp ảnh bằng drone - The Global City SOHO Art Ave lúc hoàng hôn" loading="lazy" />
+            <span class="drone-index">06</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>THE GLOBAL CITY — SOHO</strong>
+              <span>Kiến trúc đô thị lúc hoàng hôn</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-open-drone-album="6" tabindex="0" role="button" aria-label="Xem ảnh 07: Quảng trường Lâm Viên Đà Lạt">
+            <img src="assets/images/drone/drone-07.jpg" alt="Chụp ảnh bằng drone - Quảng trường Lâm Viên Đà Lạt Festival Hoa" loading="lazy" />
+            <span class="drone-index">07</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>QUẢNG TRƯỜNG LÂM VIÊN</strong>
+              <span>Lễ hội bên hồ Xuân Hương Đà Lạt</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="60" data-open-drone-album="7" tabindex="0" role="button" aria-label="Xem ảnh 08: Kiến trúc mặt đứng BM Windows">
+            <img src="assets/images/drone/drone-08.jpg" alt="Chụp ảnh bằng drone - Kiến trúc mặt đứng BM Windows lúc hoàng hôn" loading="lazy" />
+            <span class="drone-index">08</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>BM WINDOWS FAÇADE</strong>
+              <span>Kiến trúc mặt đứng &amp; thương hiệu</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="120" data-open-drone-album="8" tabindex="0" role="button" aria-label="Xem ảnh 09: Chợ Bến Thành và công trình cao tầng">
+            <img src="assets/images/drone/drone-09.jpg" alt="Chụp ảnh bằng drone - Tiến độ công trình tại trung tâm Chợ Bến Thành" loading="lazy" />
+            <span class="drone-index">09</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>TRUNG TÂM BẾN THÀNH</strong>
+              <span>Chụp tiến độ công trình cao tầng</span>
+            </figcaption>
+          </figure>
+
+          <figure class="drone-card rv" data-delay="180" data-open-drone-album="9" tabindex="0" role="button" aria-label="Xem ảnh 10: Clubhouse & Khu biệt thự lúc chạng vạng">
+            <img src="assets/images/drone/drone-10.jpg" alt="Chụp ảnh bằng drone - Sự kiện tại Clubhouse khu đô thị lúc chạng vạng" loading="lazy" />
+            <span class="drone-index">10</span>
+            <span class="drone-expand" aria-hidden="true">⤢</span>
+            <figcaption class="drone-caption">
+              <strong>CLUBHOUSE &amp; KHU BIỆT THỰ</strong>
+              <span>Sự kiện bất động sản giờ Blue Hour</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECOND KINETIC MARQUEE (Dark Outline Rhythm)
+    ========================================================== -->
+    <div class="marquee marquee-dark" aria-hidden="true">
+      <div class="marquee-track marquee-reverse">
+        <div class="marquee-group">
+          <span>NTV PRODUCTION</span><span class="m-sep">◆</span>
+          <span class="outline-word">CINEMA QUALITY</span><span class="m-sep">◆</span>
+          <span>MULTI-CAM LIVESTREAM</span><span class="m-sep">◆</span>
+          <span class="outline-word">EVENT COVERAGE</span><span class="m-sep">◆</span>
+          <span>CORPORATE STORYTELLING</span><span class="m-sep">◆</span>
+          <span class="outline-word">FAST DELIVERY</span><span class="m-sep">◆</span>
+        </div>
+        <div class="marquee-group">
+          <span>NTV PRODUCTION</span><span class="m-sep">◆</span>
+          <span class="outline-word">CINEMA QUALITY</span><span class="m-sep">◆</span>
+          <span>MULTI-CAM LIVESTREAM</span><span class="m-sep">◆</span>
+          <span class="outline-word">EVENT COVERAGE</span><span class="m-sep">◆</span>
+          <span>CORPORATE STORYTELLING</span><span class="m-sep">◆</span>
+          <span class="outline-word">FAST DELIVERY</span><span class="m-sep">◆</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ABOUT, IMPACT COUNTERS & WHY CHOOSE US
+    ========================================================== -->
+    <section class="section about-section" id="gioi-thieu">
+      <div class="container">
+        <div class="about-intro rv">
+          <span class="eyebrow">03 / VỀ NTV PRODUCTION</span>
+          <h2 class="manifesto-title">
+            CHÚNG TÔI BIẾN MỌI SỰ KIỆN VÀ CÂU CHUYỆN DOANH NGHIỆP THÀNH <span class="text-accent">TÀI SẢN TRUYỀN THÔNG BỀN VỮNG.</span>
+          </h2>
+          <div class="about-copy-grid">
+            <p>
+              <strong>Công ty TNHH Truyền Thông NTV Production</strong> đặt trụ sở tại 89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh, là tập thể gồm các đạo diễn hình ảnh, quay phim, nhiếp ảnh gia và kỹ thuật viên truyền dẫn giàu kinh nghiệm thực chiến cho các tập đoàn, chủ đầu tư bất động sản và thương hiệu lớn.
+            </p>
+            <p>
+              Không dừng ở việc “ghi hình lại diễn biến”, NTV Production đồng hành cùng phòng Marketing &amp; Ban tổ chức ngay từ khâu khảo sát, kịch bản ánh sáng – góc máy đến hậu kỳ thần tốc, phục vụ tận nơi tại <strong>TP. Hồ Chí Minh và toàn quốc</strong>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Studio Facts Bar (nson.vn style) -->
+        <div class="facts-bar rv">
+          <div class="fact-item">
+            <span class="fact-label">ĐƠN VỊ PHÁP LÝ</span>
+            <span class="fact-value">Công ty TNHH Truyền Thông NTV Production</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">VĂN PHÒNG ĐẠI DIỆN</span>
+            <span class="fact-value">89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">PHẠM VI HOẠT ĐỘNG</span>
+            <span class="fact-value">TP. Hồ Chí Minh và toàn quốc</span>
+          </div>
+        </div>
+
+        <!-- Animated Impact Counters (atinproduction.com proof) -->
+        <div class="stats-grid rv" id="statsSection">
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="500">0</span><span class="stat-suffix">+</span></div>
+            <div class="stat-label">Dự án quay chụp &amp; livestream đã bàn giao</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="200">0</span><span class="stat-suffix">+</span></div>
+            <div class="stat-label">Khách hàng doanh nghiệp &amp; tập đoàn tin tưởng</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="99" data-decimal=".9">0</span><span class="stat-suffix">%</span></div>
+            <div class="stat-label">Độ ổn định đường truyền các phiên Livestream</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number"><span class="counter" data-target="24">0</span><span class="stat-suffix">H</span></div>
+            <div class="stat-label">Tốc độ trả ảnh hậu kỳ sự kiện tiêu chuẩn</div>
+          </div>
+        </div>
+
+        <!-- 3 Value Pillars with Signature NTV Orange Top Rule (nson.vn signature) -->
+        <div class="pillars-grid">
+          <div class="pillar-card rv">
+            <div class="pillar-bar"></div>
+            <h3>TRUYỀN TẢI CÂU CHUYỆN</h3>
+            <p>Mỗi góc máy và nhịp dựng đều hướng đến mục tiêu truyền thông của thương hiệu, giữ trọn cảm xúc chân thật và sự sang trọng của sự kiện.</p>
+          </div>
+          <div class="pillar-card rv" data-delay="90">
+            <div class="pillar-bar"></div>
+            <h3>THIẾT BỊ CHUẨN ĐIỆN ẢNH</h3>
+            <p>Đầu tư đồng bộ máy quay 4K Cinema, ống kính khẩu lớn, bàn trộn hình phát sóng chuyên dụng, thiết bị dự phòng 100% tại hiện trường.</p>
+          </div>
+          <div class="pillar-card rv" data-delay="180">
+            <div class="pillar-bar"></div>
+            <h3>ĐỒNG HÀNH &amp; ĐÚNG TIẾN ĐỘ</h3>
+            <p>Khảo sát địa điểm kỹ lưỡng trước giờ G, tác phong chuyên nghiệp tại hiện trường và cam kết bàn giao sản phẩm đúng hẹn tuyệt đối.</p>
+          </div>
+        </div>
+
+        <!-- Split Block: Accordion (Why Choose Us) + Vision Card -->
+        <div class="trust-split">
+          <div class="accordion-col rv">
+            <span class="eyebrow">LÝ DO CHỌN NTV PRODUCTION</span>
+            <h3 class="sub-heading">CAM KẾT THỰC CHIẾN TỪ ĐỘI NGŨ CHUYÊN NGHIỆP</h3>
+
+            <div class="accordion" id="whyAccordion">
+              <div class="acc-item is-open">
+                <button type="button" class="acc-trigger" aria-expanded="true">
+                  <span>01. Hệ thống thiết bị Cinema 4K &amp; Livestream có phương án dự phòng</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel">
+                  <p>Mọi ekip ra hiện trường đều trang bị máy quay, ống kính, micro thu âm, pin và bộ phát mạng 4G/5G Bonding dự phòng để sự kiện và phiên livestream vận hành thông suốt không gián đoạn.</p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>02. Bàn giao ảnh PR nóng ngay tại sự kiện &amp; dựng Recap thần tốc</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel">
+                  <p>Chúng tôi hiểu tính thời điểm của truyền thông sự kiện. Ekip hỗ trợ chọn và gửi ảnh đẹp qua link cloud ngay trong chương trình để bộ phận truyền thông đăng tải kịp thời lên Fanpage và báo chí.</p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>03. Chủ động tư vấn kịch bản, góc máy &amp; phối hợp mượt với BTC</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel">
+                  <p>NTV Production trực tiếp khảo sát sảnh tiệc, kiểm tra ánh sáng sân khấu, âm thanh bàn mixer và làm việc cùng đạo diễn chương trình trước ngày diễn ra sự kiện để không bỏ lỡ bất kỳ khoảnh khắc nào.</p>
+                </div>
+              </div>
+
+              <div class="acc-item">
+                <button type="button" class="acc-trigger" aria-expanded="false">
+                  <span>04. Báo giá minh bạch, linh hoạt &amp; đầy đủ hóa đơn VAT doanh nghiệp</span>
+                  <span class="acc-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="acc-panel">
+                  <p>Các gói dịch vụ được thiết kế rõ ràng theo quy mô sự kiện và ngân sách, không phát sinh chi phí ẩn. Cung cấp đầy đủ hợp đồng, biên bản nghiệm thu và hóa đơn VAT hợp lệ từ Công ty TNHH Truyền Thông NTV Production.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vision-col rv" data-delay="120">
+            <div class="vision-card">
+              <span class="vision-watermark" aria-hidden="true">NTV</span>
+              <img src="assets/logo-ntv.png" alt="Logo Công ty TNHH Truyền Thông NTV Production" class="vision-logo" />
+              <span class="eyebrow">TẦM NHÌN &amp; SỨ MỆNH</span>
+              <blockquote class="vision-quote">
+                “Trở thành đối tác sản xuất hình ảnh &amp; truyền thông sự kiện tin cậy hàng đầu của các doanh nghiệp Việt — nơi kỹ thuật chuẩn mực giao hòa cùng tư duy sáng tạo khác biệt.”
+              </blockquote>
+              <p class="vision-sub">
+                Mỗi dự án dù lớn hay nhỏ đều được NTV Production đặt trọn tâm huyết như một tác phẩm đại diện cho uy tín của cả hai thương hiệu.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PRODUCTION WORKFLOW (4-Step Editorial Timeline)
+    ========================================================== -->
+    <section class="section process-section" id="quy-trinh">
+      <div class="container">
+        <div class="section-head rv">
+          <div class="section-head-left">
+            <span class="eyebrow">04 / QUY TRÌNH LÀM VIỆC</span>
+            <h2 class="section-title">CHUYÊN NGHIỆP TỪ Ý TƯỞNG<br />ĐẾN KHUNG HÌNH HOÀN THIỆN</h2>
+          </div>
+          <p class="section-lead">
+            Quy trình 4 bước tinh gọn, minh bạch tiến độ giúp doanh nghiệp tiết kiệm tối đa thời gian quản lý.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step rv">
+            <div class="step-head">
+              <span class="step-num">01</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>TIẾP NHẬN &amp; TƯ VẤN</h3>
+            <p>Lắng nghe mục tiêu truyền thông, quy mô sự kiện, ngân sách và đề xuất cấu hình thiết bị – nhân sự tối ưu nhất.</p>
+          </div>
+
+          <div class="process-step rv" data-delay="80">
+            <div class="step-head">
+              <span class="step-num">02</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>KHẢO SÁT &amp; KỊCH BẢN</h3>
+            <p>Khảo sát địa điểm thực tế, test đường truyền mạng / âm thanh, thống nhất timeline, shotlist hoặc kịch bản phim doanh nghiệp.</p>
+          </div>
+
+          <div class="process-step rv" data-delay="160">
+            <div class="step-head">
+              <span class="step-num">03</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>SẢN XUẤT &amp; GHI HÌNH</h3>
+            <p>Ekip có mặt sớm lắp đặt, cân chỉnh ánh sáng – âm thanh, tác nghiệp đúng tác phong và điều phối góc máy linh hoạt.</p>
+          </div>
+
+          <div class="process-step rv" data-delay="240">
+            <div class="step-head">
+              <span class="step-num">04</span>
+              <span class="step-line"></span>
+            </div>
+            <h3>HẬU KỲ &amp; BÀN GIAO</h3>
+            <p>Chỉnh màu, dựng phim, thiết kế đồ họa và chỉnh sửa theo phản hồi. Bàn giao file gốc + thành phẩm chất lượng cao đúng hẹn.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         OVERSIZED TYPOGRAPHIC CONTACT + B2B QUOTE FORM
+    ========================================================== -->
+    <section class="section contact-section" id="lien-he">
+      <div class="container">
+        <div class="section-head rv">
+          <div class="section-head-left">
+            <span class="eyebrow">05 / LIÊN HỆ &amp; NHẬN BÁO GIÁ</span>
+            <h2 class="section-title">SẴN SÀNG ĐỒNG HÀNH CÙNG<br />DỰ ÁN TIẾP THEO CỦA BẠN</h2>
+          </div>
+          <p class="section-lead">
+            Gọi trực tiếp, nhắn Zalo hoặc gửi yêu cầu bên dưới — đội ngũ NTV Production sẽ phản hồi và gửi báo giá chi tiết trong vòng 30 phút.
+          </p>
+        </div>
+
+        <!-- Giant Typographic Contact Rows (nson.vn signature) -->
+        <div class="giant-contact-list rv">
+          <a href="tel:0982673937" class="giant-row">
+            <span class="giant-label">HOTLINE / ZALO</span>
+            <span class="giant-value">0982 673 937</span>
+            <span class="giant-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="mailto:ntvproduction2026@gmail.com" class="giant-row">
+            <span class="giant-label">EMAIL DỰ ÁN</span>
+            <span class="giant-value">ntvproduction2026@gmail.com</span>
+            <span class="giant-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="https://maps.google.com/?q=89+Phan+%C4%90%C3%ACnh+Ph%C3%B9ng,+Ph%C3%BA+Nhu%E1%BA%ADn,+TP+H%E1%BB%93+Ch%C3%AD+Minh" target="_blank" rel="noopener noreferrer" class="giant-row">
+            <span class="giant-label">VĂN PHÒNG</span>
+            <span class="giant-value giant-value-address">89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh</span>
+            <span class="giant-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <!-- Quote Form + Studio Contact Details -->
+        <div class="contact-grid">
+          <div class="contact-info-card rv">
+            <img src="assets/logo-ntv.png" alt="NTV Production" class="contact-logo" />
+            <h3>CÔNG TY TNHH TRUYỀN THÔNG<br />NTV PRODUCTION</h3>
+            <p class="contact-desc">
+              Hỗ trợ tư vấn 24/7 cho các lịch sự kiện, hội nghị, livestream và sản xuất phim doanh nghiệp tại TP. Hồ Chí Minh và toàn quốc.
+            </p>
+
+            <div class="info-rows">
+              <div class="info-row">
+                <span class="info-k">ĐỊA CHỈ VĂN PHÒNG</span>
+                <span class="info-v">89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh</span>
+              </div>
+              <div class="info-row">
+                <span class="info-k">PHẠM VI HOẠT ĐỘNG</span>
+                <span class="info-v">TP. Hồ Chí Minh và toàn quốc</span>
+              </div>
+              <div class="info-row">
+                <span class="info-k">GIỜ LÀM VIỆC &amp; HỖ TRỢ</span>
+                <span class="info-v">Thứ 2 – Chủ Nhật (08:00 – 21:00) · Ekip ghi hình 24/7</span>
+              </div>
+              <div class="info-row">
+                <span class="info-k">PHÁP LÝ &amp; THANH TOÁN</span>
+                <span class="info-v">Hợp đồng đầy đủ · Xuất hóa đơn VAT doanh nghiệp</span>
+              </div>
+            </div>
+
+            <div class="social-strip">
+              <a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube ↗</a>
+              <a href="https://zalo.me/0982673937" target="_blank" rel="noopener noreferrer" class="social-pill">Zalo 0982 673 937 ↗</a>
+              <a href="tel:0982673937" class="social-pill">Gọi ngay ↗</a>
+              <a href="mailto:ntvproduction2026@gmail.com" class="social-pill">Email ↗</a>
+            </div>
+          </div>
+
+          <form class="quote-form rv" id="quoteForm" action="https://formsubmit.co/ntvproduction2026@gmail.com" method="POST" data-delay="90" novalidate>
+            <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-head">
+              <h3>GỬI YÊU CẦU BÁO GIÁ NHANH</h3>
+              <p>Điền thông tin ngắn gọn — yêu cầu sẽ được gửi trực tiếp về <strong>ntvproduction2026@gmail.com</strong>.</p>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="clientName">Họ và tên <span class="req">*</span></label>
+                <input type="text" id="clientName" name="clientName" placeholder="VD: Nguyễn Minh Anh" required />
+              </div>
+              <div class="form-group">
+                <label for="clientPhone">Số điện thoại / Zalo <span class="req">*</span></label>
+                <input type="tel" id="clientPhone" name="clientPhone" placeholder="VD: 0982 673 937" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="clientCompany">Doanh nghiệp / Đơn vị</label>
+                <input type="text" id="clientCompany" name="clientCompany" placeholder="VD: Công ty Cổ phần ABC" />
+              </div>
+              <div class="form-group">
+                <label for="serviceType">Dịch vụ quan tâm <span class="req">*</span></label>
+                <select id="serviceType" name="serviceType" required>
+                  <option value="">-- Chọn dịch vụ --</option>
+                  <option value="Quay phim sự kiện">Quay phim sự kiện</option>
+                  <option value="Chụp ảnh sự kiện">Chụp ảnh sự kiện</option>
+                  <option value="Livestream chuyên nghiệp">Livestream chuyên nghiệp</option>
+                  <option value="Quay phim doanh nghiệp">Quay phim doanh nghiệp</option>
+                  <option value="Chụp ảnh bằng drone">Chụp ảnh bằng drone</option>
+                  <option value="Combo Quay + Chụp + Livestream">Combo Quay + Chụp + Livestream trọn gói</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="projectBrief">Thời gian dự kiến &amp; mô tả ngắn</label>
+              <textarea id="projectBrief" name="projectBrief" rows="4" placeholder="VD: Hội nghị khách hàng ~300 khách tại TP. Hồ Chí Minh, cần quay highlight, chụp ảnh và livestream 2 góc máy..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full" id="quoteSubmitBtn">
+                <span class="btn-text">GỬI YÊU CẦU BÁO GIÁ</span>
+                <span class="btn-arrow">→</span>
+              </button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       STRUCTURED DARK FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#trang-chu" class="footer-logo-link">
+            <img src="assets/logo-ntv-mark.png" alt="Logo NTV Production" />
+            <div>
+              <strong>NTV PRODUCTION</strong>
+              <span>Công ty TNHH Truyền Thông NTV Production</span>
+            </div>
+          </a>
+          <p class="footer-about">
+            Chuyên sản xuất hình ảnh, quay phim sự kiện, chụp ảnh sự kiện, livestream đa góc máy và phim tự giới thiệu doanh nghiệp tại TP. Hồ Chí Minh và toàn quốc.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>DỊCH VỤ CHÍNH</h4>
+          <ul>
+            <li><a href="#dich-vu" data-select-service="Quay phim sự kiện">Quay phim sự kiện</a></li>
+            <li><a href="#dich-vu" data-select-service="Chụp ảnh sự kiện">Chụp ảnh sự kiện</a></li>
+            <li><a href="#dich-vu" data-select-service="Livestream chuyên nghiệp">Livestream đa góc máy</a></li>
+            <li><a href="#dich-vu" data-select-service="Quay phim doanh nghiệp">Quay phim doanh nghiệp</a></li>
+            <li><a href="#album-drone" data-select-service="Chụp ảnh bằng drone">Chụp ảnh bằng drone</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>LIÊN KẾT NHANH</h4>
+          <ul>
+            <li><a href="#du-an">Dự án tiêu biểu</a></li>
+            <li><a href="#gioi-thieu">Về NTV Production</a></li>
+            <li><a href="#quy-trinh">Quy trình sản xuất</a></li>
+            <li><a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer">Kênh YouTube NTV ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>THÔNG TIN LIÊN HỆ</h4>
+          <ul class="footer-contact-list">
+            <li>Hotline / Zalo: <a href="tel:0982673937">0982 673 937</a></li>
+            <li>Email: <a href="mailto:ntvproduction2026@gmail.com">ntvproduction2026@gmail.com</a></li>
+            <li>Văn phòng: 89 Phan Đình Phùng, P. Phú Nhuận, TP. Hồ Chí Minh</li>
+            <li>Phạm vi: TP. Hồ Chí Minh và toàn quốc</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Công ty TNHH Truyền Thông NTV Production. All rights reserved.</p>
+        <p class="footer-note">TP. Hồ Chí Minh &amp; Toàn Quốc · Media Production</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       REFINED FLOATING QUICK-CONTACT DOCK
+  ========================================================== -->
+  <div class="floating-dock" aria-label="Liên hệ nhanh">
+    <a href="https://zalo.me/0982673937" target="_blank" rel="noopener noreferrer" class="dock-btn dock-zalo" aria-label="Nhắn Zalo NTV Production" title="Nhắn Zalo 0982 673 937">
+      <span>Zalo</span>
+    </a>
+    <a href="tel:0982673937" class="dock-btn dock-call" aria-label="Gọi Hotline NTV Production" title="Gọi Hotline 0982 673 937">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      <span>0982 673 937</span>
+    </a>
+    <button type="button" class="dock-btn dock-top" id="backToTopBtn" aria-label="Lên đầu trang" title="Lên đầu trang" hidden>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       PROJECT DETAIL & REAL YOUTUBE PLAYER MODAL
+  ========================================================== -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Đóng hộp thoại">✕</button>
+      <div class="modal-media">
+        <iframe
+          id="modalVideoFrame"
+          class="modal-video-frame"
+          src=""
+          title="Video dự án NTV Production"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          hidden
+        ></iframe>
+        <img src="" alt="" id="modalImage" />
+        <span class="modal-badge" id="modalBadge"></span>
+      </div>
+      <div class="modal-body">
+        <div class="modal-eyebrow" id="modalCategory"></div>
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+
+        <div class="modal-specs" id="modalSpecs"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn btn-primary" id="modalQuoteBtn">
+            <span>BÁO GIÁ DỰ ÁN TƯƠNG TỰ</span>
+            <span>→</span>
+          </button>
+          <a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="modalYoutubeLink" hidden>
+            <span>Mở trên YouTube</span>
+            <span>↗</span>
+          </a>
+          <button type="button" class="btn btn-ghost" data-close-modal>Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       REAL YOUTUBE SHOWREEL DEMO MODAL
+  ========================================================== -->
+  <div class="modal" id="showreelModal" role="dialog" aria-modal="true" aria-labelledby="showreelTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-showreel">
+      <button type="button" class="modal-close" data-close-modal aria-label="Đóng Showreel">✕</button>
+      <div class="showreel-stage">
+        <iframe
+          id="showreelVideoFrame"
+          class="showreel-video-frame"
+          src=""
+          title="NTV Production Showreel YouTube"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <div class="showreel-meta-bar">
+        <div>
+          <span class="eyebrow" id="showreelChapterTag">CLIP DEMO 01 / ĐẠI NHẠC HỘI &amp; SỰ KIỆN</span>
+          <h3 id="showreelTitle">SNP CONCERT 2026 — TỔNG CÔNG TY TÂN CẢNG SÀI GÒN</h3>
+        </div>
+        <a href="https://www.youtube.com/@NTVPRODUCTION-i5d" target="_blank" rel="noopener noreferrer" class="btn btn-outline-accent btn-sm">
+          <span>Kênh YouTube NTV</span>
+          <span>↗</span>
+        </a>
+      </div>
+
+      <div class="showreel-chapters" id="showreelChapters">
+        <button type="button" class="chapter-btn is-active" data-chapter="0">
+          <span>01</span> SNP Concert 2026
+        </button>
+        <button type="button" class="chapter-btn" data-chapter="1">
+          <span>02</span> RitaVõ × KOHLER
+        </button>
+        <button type="button" class="chapter-btn" data-chapter="2">
+          <span>03</span> Elyse Island Saigon
+        </button>
+        <button type="button" class="chapter-btn" data-chapter="3">
+          <span>04</span> Khang Điền Kickoff
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DRONE ALBUM INTERACTIVE LIGHTBOX MODAL (10 Photos + Filmstrip)
+  ========================================================== -->
+  <div class="modal" id="droneLightbox" role="dialog" aria-modal="true" aria-labelledby="droneLightboxTitle" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog modal-lightbox">
+      <div class="lightbox-topbar">
+        <div class="lightbox-meta-left">
+          <span class="eyebrow">ALBUM · CHỤP ẢNH BẰNG DRONE</span>
+          <span class="lightbox-counter" id="droneCounter">01 / 10</span>
+        </div>
+        <button type="button" class="modal-close lightbox-close" data-close-modal aria-label="Đóng Album Drone">✕</button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="dronePrevBtn" aria-label="Ảnh trước">‹</button>
+        <img src="assets/images/drone/drone-01.jpg" alt="Ảnh chụp bằng drone" id="droneLightboxImg" />
+        <button type="button" class="lightbox-nav lightbox-next" id="droneNextBtn" aria-label="Ảnh tiếp theo">›</button>
+      </div>
+
+      <div class="lightbox-footer">
+        <div class="lightbox-caption-wrap">
+          <h3 id="droneLightboxTitle">TỔ QUỐC TRONG TIM — ĐẠI NHẠC HỘI &amp; PHÁO HOA</h3>
+          <p id="droneLightboxDesc">Chụp toàn cảnh trên không sân khấu đại nhạc hội và màn pháo hoa nghệ thuật quy mô lớn.</p>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="droneQuoteBtn">
+          <span>Báo giá chụp Drone</span>
+          <span>→</span>
+        </button>
+      </div>
+
+      <div class="lightbox-strip" id="droneThumbStrip" aria-label="Danh sách 10 ảnh trong album Drone"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
